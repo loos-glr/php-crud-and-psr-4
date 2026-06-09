@@ -1,0 +1,17 @@
+{
+    "name": "glr/game-collectie",
+    "description": "Een MVC CRUD applicatie met PSR-4 autoloading voor MBO 4 CSD",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/App/"
+        }
+    },
+    "authors": [
+        {
+            "name": "GLR Docent",
+            "email": "docent@glr.nl"
+        }
+    ],
+    "require": {}
+}

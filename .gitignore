@@ -1,0 +1,41 @@
+# Dependencies
+/vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local SQLite database
+src/games.sqlite
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+*.cache
+
+# PHP cache and debug
+*.phpunit.result.cache
+.phpunit.cache/
+.php-cs-fixer.cache
+
+# Test and coverage outputs
+coverage/
+.coverage/
+
+# Build and archive outputs
+dist/
+build/
+*.zip
+*.tar
+*.gz
